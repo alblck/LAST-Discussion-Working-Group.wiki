@@ -11,6 +11,7 @@ The Long-term access, storage and technology (LAST) working group aims to collab
 * **Jane Mandelbaum** - IT Project Manager at the [Library of Congress](https://www.loc.gov/careers)
 * **Arran Griffith** - [Fedora](https://fedorarepository.org) Program Manager
 * **Vincent Joguin** - President & CEO of [Eupalia SAS](https://www.eupalia.com/en/)
+* **Carl Watts** - IT Specialist (Cloud Admin) at the [Library of Congress](https://www.loc.gov/careers)
 
 ## Meetings & Getting Involved
 **Monthly Meeting**: 2nd Friday of each month @ 1pm Eastern
