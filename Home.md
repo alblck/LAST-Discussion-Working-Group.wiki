@@ -19,6 +19,4 @@ Currently this group meets monthly - 2nd Friday of the month @ 1pm Eastern
 Join our mailing list - if you are interested in following the conversation and participating asynchronously you can sign up to join our mailing list - https://groups.google.com/g/last-discussion
 
 ## Resources
-* [iPres2025 Birds of a Feather Discussion Deck](https://docs.google.com/presentation/d/1IuXuhfivgY89xCmMZ90xvPAH32tFnbbm/edit?usp=sharing&ouid=102560326564249615214&rtpof=true&sd=true)
-* [Open Framework Template](https://docs.google.com/presentation/d/1DT0vm8LFHXQRRPxV_LqxZWBmTIIFkc-W/edit?usp=share_link&ouid=102560326564249615214&rtpof=true&sd=true)
-* [Preservation Structure - Working Document](https://docs.google.com/spreadsheets/d/1mf3fdlzMOAich7Lpiz_ggIOT8XxrWd0g/edit?usp=share_link&ouid=102560326564249615214&rtpof=true&sd=true)
+We are pleased to make some of our resources available for viewing here.
