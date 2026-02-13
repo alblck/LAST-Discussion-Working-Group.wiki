@@ -13,10 +13,16 @@ The Long-term access, storage and technology (LAST) working group aims to collab
 * **Vincent Joguin** - President & CEO of [Eupalia SAS](https://www.eupalia.com/en/)
 
 ## Meetings & Getting Involved
-Currently this group meets monthly - 2nd Friday of the month @ 1pm Eastern
-* If you are interested in participating in this monthly discussion, please open an issue here, and we will reach out.
+**Monthly Meeting**: 2nd Friday of each month @ 1pm Eastern
+* If you are interested in participating in this monthly discussion, please open an [issue here](https://github.com/alblck/LAST-Discussion-Working-Group/issues), and we will reach out.
 
-Join our mailing list - if you are interested in following the conversation and participating asynchronously you can sign up to join our mailing list - https://groups.google.com/g/last-discussion
+   * Please cut and paste, then complete this into the body of the issue:
+
+   * `Name:  
+Email:  
+Organization/Institution:`
+
+**Join our mailing list**: If you are interested in following the conversation and participating asynchronously you can sign up to join our mailing list - https://groups.google.com/g/last-discussion
 
 ## Resources
 We are pleased to make some of our resources available for viewing [here](https://github.com/alblck/LAST-Discussion-Working-Group/wiki/Resources).
