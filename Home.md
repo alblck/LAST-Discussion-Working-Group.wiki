@@ -6,6 +6,7 @@ The Long-term access, storage and technology (LAST) working group aims to collab
 ### Active Stakeholders (in alphabetical order)
 * **Thomas Coughlin** - IEEE Past-President & President of [Coughlin Associates](www.storagevisions.com)
 * **Arran Griffith** - [Fedora](https://fedorarepository.org) Program Manager
+* **Neil Jefferies** - Executive Director of the [Open Preservation Foundation](https://openpreservation.org/about/meet-our-team/)
 * **Steffen Hellmold** - President at [Cerabyte](https://www.cerabyte.com)
 * **Vincent Joguin** - President & CEO of [Eupalia SAS](https://www.eupalia.com/en/)
 * **Martin Kunze** - Marketing & Founder at [Cerabyte](https://www.cerabyte.com)
