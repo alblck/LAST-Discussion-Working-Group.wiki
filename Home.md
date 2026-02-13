@@ -19,4 +19,4 @@ Currently this group meets monthly - 2nd Friday of the month @ 1pm Eastern
 Join our mailing list - if you are interested in following the conversation and participating asynchronously you can sign up to join our mailing list - https://groups.google.com/g/last-discussion
 
 ## Resources
-We are pleased to make some of our resources available for viewing here.
+We are pleased to make some of our resources available for viewing [here](https://github.com/alblck/LAST-Discussion-Working-Group/wiki/Resources).
