@@ -3,14 +3,14 @@
 ## Mission Statement
 The Long-term access, storage and technology (LAST) working group aims to collaboratively establish a resilient, interoperable, and layered architectural framework for the long-term preservation of digital information. The framework will ensure that data remains recoverable, readable, and meaningful over millennial timeframes (1,000+ years) regardless of institutional, technological, or geopolitical changes. Through multi-disciplinary, cross-organizational collaboration, this Working Group will bring experts and stakeholders, from the storage, preservation and IT ecosystems together to engage in conversation and ultimately the development of the framework.
 
-### Active Stakeholders
-* **Martin Kunze** - Marketing & Founder at [Cerabyte](https://www.cerabyte.com)
-* **Steffen Hellmold** - President at [Cerabyte](https://www.cerabyte.com)
+### Active Stakeholders (in alphabetical order)
 * **Thomas Coughlin** - IEEE Past-President & President of [Coughlin Associates](www.storagevisions.com)
+* **Arran Griffith** - [Fedora](https://fedorarepository.org) Program Manager
+* **Steffen Hellmold** - President at [Cerabyte](https://www.cerabyte.com)
+* **Vincent Joguin** - President & CEO of [Eupalia SAS](https://www.eupalia.com/en/)
+* **Martin Kunze** - Marketing & Founder at [Cerabyte](https://www.cerabyte.com)
 * **Dave Landsman** - Sr. Director of Industry Standards at [Western Digital](https://www.westerndigital.com)
 * **Jane Mandelbaum** - IT Project Manager at the [Library of Congress](https://www.loc.gov/careers)
-* **Arran Griffith** - [Fedora](https://fedorarepository.org) Program Manager
-* **Vincent Joguin** - President & CEO of [Eupalia SAS](https://www.eupalia.com/en/)
 * **Carl Watts** - IT Specialist (Cloud Admin) at the [Library of Congress](https://www.loc.gov/careers)
 
 ## Meetings & Getting Involved
