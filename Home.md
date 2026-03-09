@@ -11,7 +11,7 @@ The Long-term access, storage and technology (LAST) working group aims to collab
 * **Vincent Joguin** - President & CEO of [Eupalia SAS](https://www.eupalia.com/en/)
 * **Martin Kunze** - Marketing & Founder at [Cerabyte](https://www.cerabyte.com)
 * **Dave Landsman** - Sr. Director of Industry Standards at [Western Digital](https://www.westerndigital.com)
-* **Jane Mandelbaum** - IT Project Manager at the [Library of Congress](https://www.loc.gov/careers)
+* **Jane Mandelbaum** - Retired,[Library of Congress](https://www.loc.gov/careers)
 * **Carl Watts** - IT Specialist (Cloud Admin) at the [Library of Congress](https://www.loc.gov/careers)
 
 ## Meetings & Getting Involved
