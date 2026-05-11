@@ -7,3 +7,4 @@
 ******Presentations******
 * [Toward an ISO Standard for an Open Long-Term Storage Framework - LoC Presentation](https://drive.google.com/file/d/1Es2X18m_YmT3uNnC9OJYaYOgYYq7fvLB/view?usp=share_link)
 * [iPres2025 Birds of a Feather Discussion Deck](https://docs.google.com/presentation/d/1IuXuhfivgY89xCmMZ90xvPAH32tFnbbm/edit?usp=sharing&ouid=102560326564249615214&rtpof=true&sd=true)
+* [Toward a Self Describing Archive](https://drive.google.com/file/d/1aEXXHeK9EbszJ0yzXcmaKAgt6WFssAQF/view?usp=share_link)
