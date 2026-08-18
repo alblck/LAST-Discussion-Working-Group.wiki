@@ -4,3 +4,4 @@
 - [May 8, 2026](https://github.com/alblck/LAST-Discussion-Working-Group/wiki/May-8,-2026)
 - [June 11, 2026](https://github.com/alblck/LAST-Discussion-Working-Group/wiki/June-11,-2026)
 - [July 9, 2026](https://github.com/alblck/LAST-Discussion-Working-Group/wiki/June-11,-2026)
+- [August 13, 2026](https://github.com/alblck/LAST-Discussion-Working-Group/wiki/August-13,-2026)
