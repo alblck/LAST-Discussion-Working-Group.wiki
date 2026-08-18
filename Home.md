@@ -15,7 +15,7 @@ The Long-term access, storage and technology (LAST) working group aims to collab
 * **Carl Watts** - IT Specialist (Cloud Admin) at the [Library of Congress](https://www.loc.gov/careers)
 
 ## Meetings & Getting Involved
-**Monthly Meeting**: 2nd Friday of each month @ 1pm Eastern
+**Monthly Meeting**: 2nd Thursday of each month @ 11am Eastern
 * If you are interested in participating in this monthly discussion, please open an [issue here](https://github.com/alblck/LAST-Discussion-Working-Group/issues), and we will reach out.
 
    * Please cut and paste, then complete this into the body of the issue:
